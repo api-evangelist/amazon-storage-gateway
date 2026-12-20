@@ -1383,8 +1383,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-cancel-cache-report-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-cancel-retrieval-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1410,8 +1410,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-create-nfsfile-share-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-create-smb-file-share-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1419,8 +1419,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-create-smbfile-share-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-create-snapshot-from-volume-recovery-point-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1470,8 +1470,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-delete-cache-report-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-delete-chap-credentials-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1545,8 +1545,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-describe-cache-report-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-describe-cachedi-scsi-volumes-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1671,8 +1671,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-evict-files-failing-upload-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-file-share-info-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1710,11 +1710,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-list-cache-reports-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-list-cache-reports-output-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-list-file-shares-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1869,8 +1869,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-start-cache-report-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-start-gateway-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1953,8 +1953,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-update-nfsfile-share-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-update-smb-file-share-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1980,8 +1980,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-storage-gateway-update-smbfile-share-input-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-storage-gateway-update-snapshot-schedule-input-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2678,6 +2678,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -2742,6 +2745,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-storage-gateway-lifecycle.yml:
